@@ -534,29 +534,10 @@ section.alt {
 .hero-photo-frame img {
   border-radius: calc(var(--radius-lg) - 10px);
   width: 100%;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
-  object-position: top center;
+  height: auto;
+  display: block;
+  object-fit: contain;
   background: #ffffff;
-  border: 1px solid rgba(255, 255, 255, 0.8);
-}
-.hero-photo-frame::after {
-  content: '● OPEN TO AI/ML & DATA ROLES';
-  position: absolute;
-  bottom: -14px;
-  left: 50%;
-  transform: translateX(-50%);
-  white-space: nowrap;
-  background: #ffffff;
-  border: 1px solid var(--border-strong);
-  box-shadow: var(--shadow-sm);
-  font-family: var(--font-mono);
-  font-size: 10.5px;
-  font-weight: 600;
-  color: #065f46;
-  padding: 5px 14px;
-  border-radius: 999px;
-  letter-spacing: 0.04em;
 }
 
 /* Stats counter block */
