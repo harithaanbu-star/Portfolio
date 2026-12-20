@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects — Haritha A</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <div class="ribbon">
+    <div class="wrap">
+      <span>HARITHA A — <span class="ribbon-gold">AI &amp; DATA SCIENCE PORTFOLIO</span></span>
+      <span>COIMBATORE, TAMIL NADU, INDIA</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap nav-inner">
+      <a href="index.html" class="brand">HARITHA A <small>// AI·ML·DS</small></a>
+      <button class="nav-toggle" aria-label="Toggle navigation">MENU ☰</button>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html" class="active">Projects</a></li>
+          <li><a href="achievements.html">Achievements</a></li>
+          <li><a href="writing.html">Writing</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap dossier">
+      <span>DOSSIER</span>
+      <span class="tag-no">FILE 03 — PROJECTS</span>
+    </div>
+
+    <section class="page-hero dotfield" style="padding-bottom: 30px;">
+      <div class="wrap">
+        <span class="eyebrow">Projects</span>
+        <h1>18 builds. Six domains. One habit: shipping.</h1>
+        <p class="sub">From an AI snakebite responder to civic-tech maps, hospital staffing models, and 7 live Tableau Public dashboards — these are the projects I've taken from idea to working product.</p>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Featured Builds</h2>
+          <span class="count" data-filter-count="projects">5 SHOWN</span>
+        </div>
+
+        <div class="filter-bar" data-filter-bar="projects">
+          <button type="button" class="filter-btn active" data-filter="all">All Featured (5)</button>
+          <button type="button" class="filter-btn" data-filter="ai">AI &amp; GenAI (3)</button>
+          <button type="button" class="filter-btn" data-filter="healthcare">Healthcare (3)</button>
+          <button type="button" class="filter-btn" data-filter="fullstack">Full-Stack &amp; Civic (3)</button>
+        </div>
+
+        <div data-filter-grid="projects">
+        <!-- Project 01 -->
+        <div class="proj-card" data-category="ai healthcare">
+          <div class="proj-idx">01</div>
+          <div class="proj-body">
+            <h3>VenomGuard AI</h3>
+            <span class="proj-tagline">Snakebite Emergency Prediction System</span>
+            <p class="proj-desc">An AI-powered snakebite emergency tool, built after a real 2 a.m. emergency call about a snakebite in a rural Tamil Nadu village. It identifies the snake species from a photo or name using the Google Gemini Vision API, then predicts a personalised treatment window and antivenom estimate with a Gradient Boosting ML model — trained across 40 snake species on roughly 8,000 images, reaching ~91% accuracy. A 3-step workflow (species ID → patient details → AI prediction) outputs the exact time-critical window a victim has before irreversible damage, escalating instantly to a CRITICAL alert for high-risk species.</p>
+            <div class="tag-row">
+              <span class="tag">Python</span>
+              <span class="tag">Gradient Boosting ML</span>
+              <span class="tag">Google Gemini Vision API</span>
+              <span class="tag">HTML/CSS/JS</span>
+            </div>
+            <div class="proj-actions">
+              <a class="btn-sm" href="writing.html">Read Origin Story &rarr;</a>
+              <a class="btn-sm" href="https://github.com/harithaanbu-star" target="_blank" rel="noopener">GitHub Profile ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 02 -->
+        <div class="proj-card" data-category="fullstack">
+          <div class="proj-idx">02</div>
+          <div class="proj-body">
+            <h3>LocalPulse</h3>
+            <span class="proj-tagline">Hyperlocal Civic-Tech Platform</span>
+            <p class="proj-desc">A civic-issue reporting and tracking platform built for Tier-2 and Tier-3 Indian cities, where local problems often go unreported. Residents can flag issues with live location pins on an interactive map; a Supabase backend keeps reports synced in real time. Built end-to-end for a hackathon, with a focus on accessibility for smaller cities that mainstream civic-tech apps overlook.</p>
+            <div class="tag-row">
+              <span class="tag">React</span>
+              <span class="tag">Vite</span>
+              <span class="tag">Supabase</span>
+              <span class="tag">Leaflet / OpenStreetMap</span>
+            </div>
+            <div class="proj-actions">
+              <a class="btn-sm" href="https://github.com/harithaanbu-star" target="_blank" rel="noopener">GitHub Profile ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 03 -->
+        <div class="proj-card" data-category="ai healthcare fullstack">
+          <div class="proj-idx">03</div>
+          <div class="proj-body">
+            <h3>Hospital Staffing Demand Forecast</h3>
+            <span class="proj-tagline">Forecasting + Shift Schedule Optimisation</span>
+            <p class="proj-desc">An applied data science project (AICTE-affiliated) that forecasts hospital patient demand using XGBoost, then feeds those forecasts into an OR-Tools optimisation engine to auto-generate efficient staff shift schedules. Paired with a FastAPI + React + PostgreSQL stack, with a real hospital data acquisition plan to validate the forecasts against ground truth.</p>
+            <div class="tag-row">
+              <span class="tag">XGBoost</span>
+              <span class="tag">OR-Tools</span>
+              <span class="tag">FastAPI</span>
+              <span class="tag">React</span>
+              <span class="tag">PostgreSQL</span>
+            </div>
+            <div class="proj-actions">
+              <a class="btn-sm" href="https://github.com/harithaanbu-star" target="_blank" rel="noopener">GitHub Profile ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 04 -->
+        <div class="proj-card" data-category="healthcare fullstack">
+          <div class="proj-idx">04</div>
+          <div class="proj-body">
+            <h3>MediAI</h3>
+            <span class="proj-tagline">Deployed Medical Platform</span>
+            <p class="proj-desc">Took over a broken GitHub repository for a FastAPI + React medical platform — restructured the folder layout, patched hardcoded URLs, set up environment variables, and successfully shipped it live via Render (backend) and Vercel (frontend). A practical project highlighting deployment debugging and repository refactoring.</p>
+            <div class="tag-row">
+              <span class="tag">FastAPI</span>
+              <span class="tag">React</span>
+              <span class="tag">Render</span>
+              <span class="tag">Vercel</span>
+              <span class="tag">DevOps</span>
+            </div>
+            <div class="proj-actions">
+              <a class="btn-sm" href="https://github.com/harithaanbu-star" target="_blank" rel="noopener">GitHub Profile ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 05 -->
+        <div class="proj-card" data-category="ai">
+          <div class="proj-idx">05</div>
+          <div class="proj-body">
+            <h3>Multi-Channel Ad Spend Forecasting</h3>
+            <span class="proj-tagline">NetElixir AIgnition 3.0 Hackathon Submission</span>
+            <p class="proj-desc">A forecasting pipeline that predicts ad spend across multiple marketing channels, visualised through a Streamlit dashboard with AI-generated business insights powered by Groq's LLM API — built for a hackathon track focused on marketing analytics.</p>
+            <div class="tag-row">
+              <span class="tag">Streamlit</span>
+              <span class="tag">Groq API</span>
+              <span class="tag">Forecasting</span>
+              <span class="tag">Python</span>
+              <span class="tag">Data Analysis</span>
+            </div>
+            <div class="proj-actions">
+              <a class="btn-sm" href="https://github.com/harithaanbu-star" target="_blank" rel="noopener">GitHub Profile ↗</a>
+            </div>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tableau">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Interactive Tableau Public Dashboards</h2>
+          <span class="count" data-filter-count="tableau">7 SHOWN</span>
+        </div>
+
+        <div class="filter-bar" data-filter-bar="tableau">
+          <button type="button" class="filter-btn active" data-filter="all">All Dashboards (7)</button>
+          <button type="button" class="filter-btn" data-filter="sales">Sales &amp; Retail (2)</button>
+          <button type="button" class="filter-btn" data-filter="forecast">Forecasting &amp; Economics (3)</button>
+          <button type="button" class="filter-btn" data-filter="geo-edu">Geospatial &amp; Public (2)</button>
+        </div>
+
+        <div class="mini-grid" data-filter-grid="tableau">
+          <div class="mini-card" data-category="sales">
+            <div>
+              <h4>Elite Furnishop Analytics</h4>
+              <p>Interactive furniture sales analytics dashboard exploring product performance, revenue trends, and regional breakdowns.</p>
+            </div>
+            <div class="proj-actions" style="margin-top: 14px;">
+              <a class="btn-sm live" href="https://public.tableau.com/app/profile/haritha.a5445/viz/EliteFurnishopAnalytics1/FurntinuesalesDashboard" target="_blank" rel="noopener"><span class="live-dot"></span>Live Dashboard ↗</a>
+              <span class="tag">Tableau · Sales</span>
+            </div>
+          </div>
+
+          <div class="mini-card" data-category="geo-edu">
+            <div>
+              <h4>TN Exam Analysis</h4>
+              <p>Interactive dashboard analyzing Tamil Nadu examination performance metrics and trends.</p>
+            </div>
+            <div class="proj-actions" style="margin-top: 14px;">
+              <a class="btn-sm live" href="https://public.tableau.com/app/profile/haritha.a5445/viz/Tnexamanalysis/Dashboard1" target="_blank" rel="noopener"><span class="live-dot"></span>Live Dashboard ↗</a>
+              <span class="tag">Tableau · Education</span>
+            </div>
+          </div>
+
+          <div class="mini-card" data-category="forecast">
+            <div>
+              <h4>GDP Analysis</h4>
+              <p>Interactive macroeconomic visualization examining GDP metrics and comparative trends.</p>
+            </div>
+            <div class="proj-actions" style="margin-top: 14px;">
+              <a class="btn-sm live" href="https://public.tableau.com/app/profile/haritha.a5445/viz/GDPANALYSIS_17917378802890/GDP_ANALYSIS" target="_blank" rel="noopener"><span class="live-dot"></span>Live Dashboard ↗</a>
+              <span class="tag">Tableau · Economics</span>
+            </div>
+          </div>
+
+          <div class="mini-card" data-category="forecast">
+            <div>
+              <h4>Sales Trend &amp; Future Trend</h4>
+              <p>Segment-level sales trend analysis paired with future forecasting visuals.</p>
+            </div>
+            <div class="proj-actions" style="margin-top: 14px;">
+              <a class="btn-sm live" href="https://public.tableau.com/app/profile/haritha.a5445/viz/salestrendandfuturetrend/Segment_Sales_Forecast" target="_blank" rel="noopener"><span class="live-dot"></span>Live Dashboard ↗</a>
+              <span class="tag">Tableau · Forecasting</span>
+            </div>
+          </div>
+
+          <div class="mini-card" data-category="sales">
+            <div>
+              <h4>Pizza Sales Analysis</h4>
+              <p>Business intelligence dashboard tracking pizza order volume, revenue, and category insights.</p>
+            </div>
+            <div class="proj-actions" style="margin-top: 14px;">
+              <a class="btn-sm live" href="https://public.tableau.com/app/profile/haritha.a5445/viz/Pizzasalesanalysis_17797615642490/Dashboard1" target="_blank" rel="noopener"><span class="live-dot"></span>Live Dashboard ↗</a>
+              <span class="tag">Tableau · Retail</span>
+            </div>
+          </div>
+
+          <div class="mini-card" data-category="forecast">
+            <div>
+              <h4>Store Data — Sales Forecast</h4>
+              <p>Time-series line chart forecasting store sales performance over upcoming periods.</p>
+            </div>
+            <div class="proj-actions" style="margin-top: 14px;">
+              <a class="btn-sm live" href="https://public.tableau.com/app/profile/haritha.a5445/viz/Storedata_17917218234370/Sales_Forecast_Line" target="_blank" rel="noopener"><span class="live-dot"></span>Live Dashboard ↗</a>
+              <span class="tag">Tableau · Time Series</span>
+            </div>
+          </div>
+
+          <div class="mini-card" data-category="geo-edu">
+            <div>
+              <h4>India — Dual-Axis Mega Plant Map</h4>
+              <p>Geospatial dual-axis map visualization across India highlighting mega plant locations.</p>
+            </div>
+            <div class="proj-actions" style="margin-top: 14px;">
+              <a class="btn-sm live" href="https://public.tableau.com/app/profile/haritha.a5445/viz/india_17917212934010/Dual_Axis_MegaPlant_Map" target="_blank" rel="noopener"><span class="live-dot"></span>Live Dashboard ↗</a>
+              <span class="tag">Tableau · Geospatial</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="btn-row" style="justify-content: center; margin-top: 40px;">
+          <a class="btn gold" href="https://public.tableau.com/app/profile/haritha.a5445/vizzes" target="_blank" rel="noopener">View All Dashboards on Tableau Public &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Data Analysis &amp; ML Fundamentals</h2>
+          <span class="count">06 BUILDS</span>
+        </div>
+
+        <div class="mini-grid">
+          <div class="mini-card">
+            <div>
+              <h4>Spotify Music Popularity Prediction</h4>
+              <p>Predicting song popularity using Multiple Linear Regression models trained on audio features.</p>
+            </div>
+            <span class="tag">Jupyter · Regression</span>
+          </div>
+
+          <div class="mini-card">
+            <div>
+              <h4>Fish Weight Prediction</h4>
+              <p>Predicts fish weight from dimensions with Simple Linear Regression (R² ≈ 0.425, MAE ≈ 180).</p>
+            </div>
+            <span class="tag">Jupyter · Regression</span>
+          </div>
+
+          <div class="mini-card">
+            <div>
+              <h4>Diabetes EDA</h4>
+              <p>Exploratory data analysis on a diabetes dataset, surfacing key health distributions, risk correlations, and patterns.</p>
+            </div>
+            <span class="tag">Jupyter · EDA</span>
+          </div>
+
+          <div class="mini-card">
+            <div>
+              <h4>Restaurant Sales EDA</h4>
+              <p>Exploratory analysis of restaurant sales data to surface purchasing patterns, peak times, and performance trends.</p>
+            </div>
+            <span class="tag">Python · EDA</span>
+          </div>
+
+          <div class="mini-card">
+            <div>
+              <h4>Student Stress Analysis</h4>
+              <p>Excel-based data analysis of student surveys, linking study habits, sleep parameters, and academic pressure to stress levels.</p>
+            </div>
+            <span class="tag">Excel · Analysis</span>
+          </div>
+
+          <div class="mini-card">
+            <div>
+              <h4>Preprocessing Pipeline</h4>
+              <p>An educational codebase focused on outlier detection, data scaling, and handling missing parameters.</p>
+            </div>
+            <span class="tag">Jupyter · Preprocessing</span>
+          </div>
+        </div>
+
+        <div class="btn-row" style="justify-content: center; margin-top: 50px;">
+          <a class="btn primary" href="https://github.com/harithaanbu-star" target="_blank" rel="noopener">Browse All Repositories on GitHub &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="fcol">
+        <h4>Haritha A</h4>
+        <p style="max-width: 260px; opacity: 0.85; font-size: 14px;">AI &amp; Data Science student building ML solutions with real-world impact, from Coimbatore, Tamil Nadu.</p>
+      </div>
+      <div class="fcol">
+        <h4>Navigate</h4>
+        <div class="flinks">
+          <a href="about.html">About</a>
+          <a href="projects.html">Projects</a>
+          <a href="achievements.html">Achievements</a>
+          <a href="writing.html">Writing</a>
+        </div>
+      </div>
+      <div class="fcol">
+        <h4>Connect</h4>
+        <div class="flinks">
+          <a href="https://github.com/harithaanbu-star" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/haritha--anbu/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="https://medium.com/@harithaanbu208" target="_blank" rel="noopener">Medium ↗</a>
+          <a href="https://www.kaggle.com/harithaanbu" target="_blank" rel="noopener">Kaggle ↗</a>
+          <a href="https://public.tableau.com/app/profile/haritha.a5445/vizzes" target="_blank" rel="noopener">Tableau Public ↗</a>
+          <a href="mailto:harithaanbu34@gmail.com">Email</a>
+        </div>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <span>© 2026 Haritha A. All rights reserved.</span>
+      <span>Coimbatore, Tamil Nadu, India</span>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
